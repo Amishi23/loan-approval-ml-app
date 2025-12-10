@@ -151,6 +151,16 @@ source venv/bin/activate
 pip install -r requirements.txt
 
 streamlit run app.py
+## App Screenshot
+
+## App Screenshots
+
+![Screenshot 1](screenshots/Screenshot 2025-12-10 234721.png)
+![Screenshot 2](screenshots/Screenshot 2025-12-10 234638.png)
+![Screenshot 3](screenshots/Screenshot 2025-12-10 234519.png)
+![Screenshot 4](screenshots/Screenshot 2025-12-10 234219.png)
+
+
 
 
 
